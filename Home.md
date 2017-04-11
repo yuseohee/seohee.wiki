@@ -4,7 +4,7 @@
 - 프로토타입을 이용한 상속 (클래스 개념 없이 객체의 프로토타입으로 상속을 구현하는 방식)
 
 
-#####6.2.1프로토타입을 이용한 상속
+##### 6.2.1프로토타입을 이용한 상속
 ```javascript
 function create_object(o) {
 	function F() {}
@@ -109,7 +109,7 @@ console.log(student.getAge());
 - 참조 그림 6-6
 - 예제 6-6은 얕은 복사를 사용하는 extend()함수를 사용하여 student객체를 확장시켰다.
 
-#####6.2.2 클래스 기반의 상속
+##### 6.2.2 클래스 기반의 상속
 ->예제 6-7
 ```javascript
 function Person(arg) {
